@@ -1,0 +1,6 @@
+check	actual	expected	status
+daily_total	11299701	11299701	PASS
+dropoff_grid_total	11098224	11098224	PASS
+hourly_total	11299701	11299701	PASS
+monthly_total	11299701	11299701	PASS
+pickup_grid_total	11100757	11100757	PASS
